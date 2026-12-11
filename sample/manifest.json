@@ -1,0 +1,9 @@
+{
+  "id": "open-in-terminal",
+  "name": "Open in Terminal",
+  "version": "1.0.0",
+  "minAppVersion": "1.0.0",
+  "description": "Right-click any file or folder to open a terminal (Warp, iTerm2 or macOS Terminal) in its folder.",
+  "author": "Jose Rivera",
+  "isDesktopOnly": true
+}

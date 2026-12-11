@@ -1,0 +1,25 @@
+{
+  "name": "open-in-terminal",
+  "version": "1.0.0",
+  "description": "Right-click any file or folder to open a terminal (Warp, iTerm2 or macOS Terminal) in its folder.",
+  "main": "main.js",
+  "private": true,
+  "scripts": {
+    "dev": "vite build --watch --mode development",
+    "build": "tsc --noEmit && vite build",
+    "typecheck": "tsc --noEmit",
+    "test": "jest",
+    "test:watch": "jest --watch",
+    "test:coverage": "jest --coverage"
+  },
+  "license": "MIT",
+  "devDependencies": {
+    "@types/jest": "^30.0.0",
+    "@types/node": "^22.0.0",
+    "jest": "^30.5.2",
+    "obsidian": "^1.16.0",
+    "ts-jest": "^29.4.15",
+    "typescript": "~5.9.3",
+    "vite": "^8.4.2"
+  }
+}
